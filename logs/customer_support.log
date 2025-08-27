@@ -1,0 +1,26 @@
+2025-08-15 05:50:16,001 - Running query: What is your return policy?
+2025-08-15 05:51:32,795 - Running query: What is your return policy?
+2025-08-15 05:53:42,706 - Running query: What is your return policy?
+2025-08-15 05:53:43,229 - Guardrail checking input: What is your return policy?
+2025-08-15 05:53:53,020 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:53:53,323 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:53:53,326 - Running query: What's the status of order 12345?
+2025-08-15 05:53:53,333 - Guardrail checking input: What's the status of order 12345?
+2025-08-15 05:53:54,190 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:53:54,292 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:53:54,297 - Running query: This is a stupid product! Fix it!
+2025-08-15 05:53:54,297 - Guardrail checking input: This is a stupid product! Fix it!
+2025-08-15 05:53:55,355 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:54:01,462 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:54:01,465 - Negative language detected, triggering guardrail.
+2025-08-15 05:54:01,465 - Guardrail tripwire triggered: Guardrail InputGuardrail triggered tripwire
+2025-08-15 05:54:01,466 - Running query: Can you help with my order and warranty? Also, what's the return process?
+2025-08-15 05:54:01,466 - Guardrail checking input: Can you help with my order and warranty? Also, what's the return process?
+2025-08-15 05:54:03,320 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:54:03,390 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:54:03,392 - Complex or invalid query detected, triggering guardrail for escalation.
+2025-08-15 05:54:03,392 - Guardrail tripwire triggered: Guardrail InputGuardrail triggered tripwire
+2025-08-15 05:54:03,393 - Running query: What's the status of order 99999?
+2025-08-15 05:54:03,393 - Guardrail checking input: What's the status of order 99999?
+2025-08-15 05:54:04,377 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-08-15 05:54:05,122 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
